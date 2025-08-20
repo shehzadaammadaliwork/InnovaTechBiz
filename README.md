@@ -1,16 +1,16 @@
-# vixan next js
+# InnovaTechBiz Next JS
 
-- jamilrayhan100@gmail.com
+- innovatechbizofficial@gmail.com
 
 <details>
-<summary> vixan  </summary>
+<summary> React / Next JS </summary>
 
--   [** vixan **](https://www.facebook.com/jamil.rayhan100)
+-   [** InnovaTechBiz **](https://www.facebook.com/InnovaTechBiz)
 
-    -   vixan Next js
-    -   vixan HTML
-    -   vixan Wordpress
-    -   vixan PSD
-    -   vixan Figma
+    -   InnovaTechBiz Next js
+    -   InnovaTechBiz HTML
+    -   InnovaTechBiz Wordpress
+    -   InnovaTechBiz PSD
+    -   InnovaTechBiz Figma
     
 </details>
